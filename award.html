@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-863PDW5W9Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-863PDW5W9Q');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <meta property="og:title" content="Academic Staff Recognition & Excellence Award 2026" />
+  <meta property="og:description" content="Academic Staff Recognition and Excellence at the 2026 Metropolitan College Graduation Ceremony." />
+  <meta property="og:image" content="https://giorgosbouh.github.io/github-portfolio/award1.jpeg"/>
+  <meta property="og:url" content="https://giorgosbouh.github.io/github-portfolio/award.html" />
+  <meta property="og:type" content="article" />
+
+  <title>Academic Staff Recognition & Excellence Award 2026</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    .award-slider { position:relative; width:100%; margin:0 auto 24px; background:#111; border-radius:8px; overflow:hidden; }
+    .award-slider img { display:block; width:100%; height:clamp(240px,55vw,650px); object-fit:contain; }
+    .award-slider button { position:absolute; top:50%; transform:translateY(-50%); border:0; border-radius:50%; background:rgba(0,0,0,.65); color:white; width:46px; height:46px; font-size:28px; cursor:pointer; z-index:2; }
+    .award-slider button:hover { background:#000; }
+    .award-slider button:focus-visible { outline:3px solid white; }
+    .award-prev { left:12px; } .award-next { right:12px; }
+    .award-counter { position:absolute; bottom:10px; left:50%; transform:translateX(-50%); background:rgba(0,0,0,.65); color:white; padding:4px 12px; border-radius:20px; font-size:14px; }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <img src="profile.jpg" alt="Georgios Bouchouras" class="profile-photo" />
+  <h1>Georgios Bouchouras, PhD</h1>
+  <p><strong>Senior Lecturer in Biomechanics</strong></p>
+  <p style="font-size:smaller;">Metropolitan College, in collaboration with University of East London</p>
+  <p><strong>Biomechanics | Gait Analysis | AI | Clinical Motion Analysis</strong></p>
+</header>
+
+<nav>
+  <ul class="tabs">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="news.html">News</a></li>
+    <li><a href="publications.html">Publications</a></li>
+    <li><a href="projects.html">Projects</a></li>
+  </ul>
+</nav>
+
+<div class="section">
+<div class="two-col">
+<div class="col-text">
+
+<h2>Academic Staff Recognition &amp; Excellence Award 2026</h2>
+
+<p><strong>November 18, 2026</strong></p>
+
+<div class="award-slider" role="region" aria-label="Award ceremony photographs" tabindex="0">
+  <img id="award-photo" src="award1.jpeg" alt="Award ceremony photograph 1">
+  <button type="button" class="award-prev" aria-label="Previous photograph">&#10094;</button>
+  <button type="button" class="award-next" aria-label="Next photograph">&#10095;</button>
+  <span class="award-counter" aria-live="polite">1 / 3</span>
+</div>
+
+<p>It is a great honour to receive the Academic Staff Recognition &amp; Excellence Award from Metropolitan College during the 2026 Graduation Ceremony at the Thessaloniki Concert Hall.</p>
+
+<p>This recognition represents a particularly meaningful milestone in my academic career. Being recognised by a major educational organisation such as Metropolitan College, where I have been teaching since 2018, is both a privilege and a source of motivation to continue pursuing excellence in education and research.</p>
+
+<p>I would like to express my sincere gratitude to the leadership and management of Metropolitan College for their recognition and trust, to my colleagues for their collaboration, inspiration and continuous support, and to my family for standing beside me throughout this journey.</p>
+
+<p>Above all, I would like to thank my students. Their curiosity, questions, challenges and achievements continually inspire me to become a better educator and researcher.</p>
+
+<p>I firmly believe that academic excellence goes far beyond publications, qualifications or professional distinctions. Its true value lies in the lasting impact we have on our students, in our ability to inspire curiosity, cultivate independent thinking, recognise potential and empower others to reach beyond what they believe is possible.</p>
+
+<p><strong>The greatest achievement of an educator is not to be recognised for what they know, but to be remembered for what they helped others discover.</strong></p>
+
+<p>I receive this award with gratitude, humility and a renewed sense of responsibility towards the next generation of students.</p>
+
+</div>
+</div>
+</div>
+
+
+
+</div>
+
+<script>
+  (() => {
+    const photos = ['award1.jpeg', 'award2.png', 'award4.png'];
+    const slider = document.querySelector('.award-slider');
+    const photo = document.getElementById('award-photo');
+    const counter = slider.querySelector('.award-counter');
+    let index = 0;
+    function move(step) {
+      index = (index + step + photos.length) % photos.length;
+      photo.src = photos[index];
+      photo.alt = `Award ceremony photograph ${index + 1}`;
+      counter.textContent = `${index + 1} / ${photos.length}`;
+    }
+    slider.querySelector('.award-prev').addEventListener('click', () => move(-1));
+    slider.querySelector('.award-next').addEventListener('click', () => move(1));
+    slider.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+        event.preventDefault();
+        move(event.key === 'ArrowLeft' ? -1 : 1);
+      }
+    });
+  })();
+</script>
+</body>
+</html>
